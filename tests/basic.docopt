@@ -1,0 +1,12 @@
+Basic
+
+This is a basic example of what you can build with Docopt. You get safe parsing, useful error messages, all for the price of writing a simple help page!
+
+Usage:
+  myprog [options] <file> <files>...
+  myprog -h | --help
+  myprog --version
+
+Options:
+  -a, --alpha    Set the alpha level
+  -f, --force    Force the task to complete
